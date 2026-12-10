@@ -1,0 +1,15 @@
+{
+  "build": "p97c-7958a8",
+  "stack": [
+    "javascript",
+    "typescript",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 523,
+  "rev": "ve7g-4e51"
+}
